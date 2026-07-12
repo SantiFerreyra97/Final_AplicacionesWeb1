@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ViajaYa Turismo - Reserva</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">ViajaYa Turismo</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="destinos.html">Destinos</a></li>
+            <li class="nav-item"><a class="nav-link active" href="reserva.html">Reservar</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container pagina-reserva">
+    <h1>Reservá tu viaje</h1>
+
+    <section class="reserva-layout">
+
+      <form id="formReserva" novalidate class="formulario-reserva">
+
+        <div class="campo-formulario">
+          <label for="nombre" class="form-label">Nombre completo</label>
+          <input type="text" id="nombre" name="nombre" class="form-control" placeholder="Ej: Santiago Ferreyra">
+          <span class="mensaje-error" id="errorNombre"></span>
+        </div>
+
+        <div class="campo-formulario">
+          <label for="email" class="form-label">Email</label>
+          <input type="text" id="email" name="email" class="form-control" placeholder="Ej: santi@correo.com">
+          <span class="mensaje-error" id="errorEmail"></span>
+        </div>
+
+        <div class="campo-formulario">
+          <label for="destino" class="form-label">Destino</label>
+          <select id="destino" name="destino" class="form-select">
+            <option value="">Seleccione un destino</option>
+          </select>
+          <span class="mensaje-error" id="errorDestino"></span>
+        </div>
+
+        <div class="campo-formulario campo-doble">
+          <div>
+            <label for="cantidadPersonas" class="form-label">Cantidad de personas</label>
+            <input type="number" id="cantidadPersonas" name="cantidadPersonas" class="form-control" min="1" value="1">
+            <span class="mensaje-error" id="errorPersonas"></span>
+          </div>
+          <div>
+            <label for="cantidadDias" class="form-label">Cantidad de días</label>
+            <input type="number" id="cantidadDias" name="cantidadDias" class="form-control" min="1" value="1">
+            <span class="mensaje-error" id="errorDias"></span>
+          </div>
+        </div>
+
+        <div class="campo-formulario form-check">
+          <input type="checkbox" id="incluyeExcursion" name="incluyeExcursion" class="form-check-input">
+          <label for="incluyeExcursion" class="form-check-label">Incluir excursión guiada (+$8.000 por persona)</label>
+        </div>
+
+        <button type="submit" class="btn btn-warning btn-lg">Confirmar reserva</button>
+        <p id="mensajeConfirmacion" class="mensaje-confirmacion"></p>
+      </form>
+
+      <aside class="resumen-reserva">
+        <h2>Resumen</h2>
+        <p>Precio por día: <span id="precioPorDia">$0</span></p>
+        <p class="total-estimado">Total estimado: <span id="totalEstimado">$0</span></p>
+
+        <div id="ultimaReserva"></div>
+      </aside>
+
+    </section>
+  </main>
+
+  <footer class="footer-pie">
+    <div class="container footer-contenido">
+      <p>&copy; 2026 ViajaYa Turismo - Trabajo Práctico Final Aplicaciones Web 1</p>
+      <p>Contacto: info@viajaya.com | Tel: 351-000-0000</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

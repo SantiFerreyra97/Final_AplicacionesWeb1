@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ViajaYa Turismo - Contacto</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+        <a class="navbar-brand" href="index.html">ViajaYa Turismo</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="destinos.html">Destinos</a></li>
+            <li class="nav-item"><a class="nav-link" href="reserva.html">Reservar</a></li>
+            <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container pagina-contacto">
+    <h1>Contacto</h1>
+
+    <section class="contacto-layout">
+
+      <article class="datos-contacto">
+        <h2>Nuestros datos</h2>
+        <p><strong>Dirección:</strong> Av. Siempre Viva 123, Córdoba</p>
+        <p><strong>Teléfono:</strong> 351-000-0000</p>
+        <p><strong>Email:</strong> info@viajaya.com</p>
+        <p><strong>Horario de atención:</strong> Lunes a viernes de 9 a 18 hs</p>
+      </article>
+
+      <form id="formContacto" novalidate class="formulario-contacto">
+        <h2>Envianos tu consulta</h2>
+
+        <div class="campo-formulario">
+          <label for="nombreContacto" class="form-label">Nombre completo</label>
+          <input type="text" id="nombreContacto" name="nombreContacto" class="form-control" placeholder="Ej: Santiago Ferreyra">
+          <span class="mensaje-error" id="errorNombreContacto"></span>
+        </div>
+
+        <div class="campo-formulario">
+          <label for="emailContacto" class="form-label">Email</label>
+          <input type="text" id="emailContacto" name="emailContacto" class="form-control" placeholder="Ej: santi@correo.com">
+          <span class="mensaje-error" id="errorEmailContacto"></span>
+        </div>
+
+        <div class="campo-formulario">
+          <label for="mensajeContacto" class="form-label">Mensaje</label>
+          <textarea id="mensajeContacto" name="mensajeContacto" class="form-control" rows="4" placeholder="Contanos qué necesitás"></textarea>
+          <span class="mensaje-error" id="errorMensajeContacto"></span>
+        </div>
+
+        <button type="submit" class="btn btn-warning btn-lg">Enviar</button>
+        <p id="mensajeEnviado" class="mensaje-confirmacion"></p>
+      </form>
+
+    </section>
+  </main>
+
+  <footer class="footer-pie">
+    <div class="container footer-contenido">
+      <p>&copy; 2026 ViajaYa Turismo - Trabajo Práctico Final Aplicaciones Web 1</p>
+      <p>Contacto: info@viajaya.com | Tel: 351-000-0000</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
