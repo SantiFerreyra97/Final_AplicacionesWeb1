@@ -1,0 +1,260 @@
+/* ===== Variables de color ===== */
+:root {
+  --color-primario: #0d3b66;
+  --color-secundario: #f4a836;
+  --color-fondo: #f7f7f7;
+  --color-texto: #333333;
+  --color-error: #d9534f;
+}
+
+/* ===== Base ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: var(--color-texto);
+  background-color: var(--color-fondo);
+}
+
+main {
+  min-height: 70vh;
+  padding-bottom: 40px;
+}
+
+h1 {
+  margin-top: 25px;
+  margin-bottom: 20px;
+  color: var(--color-primario);
+}
+
+h2 {
+  color: var(--color-primario);
+  margin-bottom: 15px;
+}
+
+/* ===== Header y navbar ===== */
+.navbar {
+  background-color: var(--color-primario);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.4rem;
+}
+
+/* ===== Hero (index) ===== */
+.hero {
+  background: linear-gradient(rgba(13, 59, 102, 0.8), rgba(13, 59, 102, 0.8)), url("https://picsum.photos/1200/500?blur=2");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero-contenido h1 {
+  color: white;
+  font-size: 2.5rem;
+}
+
+.hero-contenido p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+/* ===== Sección "Por qué elegirnos" con Flexbox ===== */
+.por-que-elegirnos {
+  margin-top: 40px;
+}
+
+.ventajas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: space-between;
+}
+
+.ventaja-item {
+  flex: 1 1 280px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+}
+
+.ventaja-item:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== Grid de destinos ===== */
+.grid-destinos {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.tarjeta-destino {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta-destino-hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+}
+
+.tarjeta-destino-icono {
+  font-size: 3rem;
+  text-align: center;
+  padding: 20px 0 10px 0;
+  background-color: var(--color-primario);
+  color: white;
+}
+
+.tarjeta-destino-cuerpo {
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.tarjeta-destino-precio {
+  font-weight: bold;
+  color: var(--color-primario);
+  margin-bottom: 10px;
+}
+
+.tarjeta-destino-detalle {
+  display: none;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.tarjeta-destino-botones {
+  margin-top: auto;
+  display: flex;
+  gap: 10px;
+}
+
+/* ===== Reserva ===== */
+.reserva-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.formulario-reserva {
+  flex: 2 1 400px;
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.campo-formulario {
+  margin-bottom: 18px;
+}
+
+.campo-doble {
+  display: flex;
+  gap: 15px;
+}
+
+.campo-doble > div {
+  flex: 1;
+}
+
+.mensaje-error {
+  display: block;
+  color: var(--color-error);
+  font-size: 0.85rem;
+  margin-top: 4px;
+  min-height: 18px;
+}
+
+.mensaje-confirmacion {
+  color: #2e7d32;
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.resumen-reserva {
+  flex: 1 1 250px;
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  height: fit-content;
+}
+
+.total-estimado {
+  font-size: 1.3rem;
+  font-weight: bold;
+  color: var(--color-primario);
+}
+
+.reserva-guardada {
+  margin-top: 20px;
+  border-top: 1px solid #ddd;
+  padding-top: 15px;
+  font-size: 0.9rem;
+}
+
+/* ===== Contacto ===== */
+.contacto-layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.datos-contacto,
+.formulario-contacto {
+  flex: 1 1 300px;
+  background-color: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Footer ===== */
+.footer-pie {
+  background-color: var(--color-primario);
+  color: white;
+  padding: 20px 0;
+  text-align: center;
+  margin-top: 30px;
+}
+
+.footer-contenido p {
+  margin: 4px 0;
+  font-size: 0.9rem;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .grid-destinos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-contenido h1 {
+    font-size: 1.8rem;
+  }
+
+  .campo-doble {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 480px) {
+  .grid-destinos {
+    grid-template-columns: 1fr;
+  }
+}
