@@ -3,7 +3,7 @@ var destinos = [
   {
     id: 1,
     nombre: "Bariloche",
-    icono: "🏔️",
+    imagen: "img/Bariloche.jpg",
     descripcion: "Montañas, lagos y chocolate. Ideal para los amantes de la naturaleza.",
     precioPorDia: 45000,
     tieneExcursion: true
@@ -11,7 +11,7 @@ var destinos = [
   {
     id: 2,
     nombre: "Cataratas del Iguazú",
-    icono: "🌊",
+    imagen: "img/cataratas-iguazu.avif",
     descripcion: "Una de las maravillas naturales del mundo, rodeada de selva misionera.",
     precioPorDia: 38000,
     tieneExcursion: true
@@ -19,7 +19,7 @@ var destinos = [
   {
     id: 3,
     nombre: "Mendoza",
-    icono: "🍇",
+    imagen: "img/mendoza.jpg",
     descripcion: "Bodegas, montañas y los mejores vinos del país.",
     precioPorDia: 40000,
     tieneExcursion: true
@@ -27,7 +27,7 @@ var destinos = [
   {
     id: 4,
     nombre: "Salta",
-    icono: "🏜️",
+    imagen: "img/salta.jpg",
     descripcion: "Paisajes del norte argentino, quebradas y cerros de colores.",
     precioPorDia: 35000,
     tieneExcursion: true
@@ -35,7 +35,7 @@ var destinos = [
   {
     id: 5,
     nombre: "Mar del Plata",
-    icono: "🏖️",
+    imagen: "img/mardel.jpg",
     descripcion: "Playa, sol y descanso frente al mar.",
     precioPorDia: 30000,
     tieneExcursion: false
@@ -59,7 +59,7 @@ function crearTarjetaDestino(destino) {
   tarjeta.setAttribute("data-id", destino.id);
 
   var html = "";
-  html += '<div class="tarjeta-destino-icono">' + destino.icono + "</div>";
+  html += '<img class="tarjeta-destino-imagen" src="' + destino.imagen + '" alt="' + destino.nombre + '">';
   html += '<div class="tarjeta-destino-cuerpo">';
   html += "<h3>" + destino.nombre + "</h3>";
   html += '<p class="tarjeta-destino-precio">$' + destino.precioPorDia.toLocaleString("es-AR") + " por día, por persona</p>";

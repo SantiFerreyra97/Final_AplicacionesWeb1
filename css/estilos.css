@@ -108,12 +108,10 @@ h2 {
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
 }
 
-.tarjeta-destino-icono {
-  font-size: 3rem;
-  text-align: center;
-  padding: 20px 0 10px 0;
-  background-color: var(--color-primario);
-  color: white;
+.tarjeta-destino-imagen {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
 }
 
 .tarjeta-destino-cuerpo {
