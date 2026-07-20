@@ -42,7 +42,7 @@ var destinos = [
   }
 ];
 
-// ============ FUNCIONES PARA MOSTRAR DESTINOS ============
+
 
 function buscarDestinoPorId(id) {
   for (var i = 0; i < destinos.length; i++) {
@@ -72,7 +72,7 @@ function crearTarjetaDestino(destino) {
 
   tarjeta.innerHTML = html;
 
-  // Evento de mouse: resaltar la tarjeta al pasar por encima
+
   tarjeta.addEventListener("mouseenter", function () {
     tarjeta.classList.add("tarjeta-destino-hover");
   });
@@ -80,7 +80,7 @@ function crearTarjetaDestino(destino) {
     tarjeta.classList.remove("tarjeta-destino-hover");
   });
 
-  // Botón "Ver más": muestra u oculta la descripción del destino
+
   var botonVerMas = tarjeta.querySelector(".btn-ver-mas");
   var detalle = tarjeta.querySelector(".tarjeta-destino-detalle");
   botonVerMas.addEventListener("click", function () {
@@ -120,7 +120,7 @@ function mostrarDestinos(idContenedor, cantidad) {
   }
 }
 
-// ============ FUNCIONES DE VALIDACIÓN ============
+//  FUNCIONES DE VALIDACIÓN 
 
 function validarNombre(valor) {
   var regexNombre = /^[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+$/;
@@ -148,7 +148,7 @@ function limpiarError(idSpanError) {
   mostrarError(idSpanError, "");
 }
 
-// ============ PÁGINA RESERVA ============
+// PÁGINA RESERVA 
 
 function llenarSelectDestinos() {
   var select = document.getElementById("destino");
@@ -393,7 +393,7 @@ function inicializarPaginaReserva() {
   formulario.addEventListener("submit", manejarSubmitReserva);
 }
 
-// ============ PÁGINA CONTACTO ============
+//  PÁGINA CONTACTO 
 
 function manejarSubmitContacto(evento) {
   evento.preventDefault();
@@ -443,7 +443,7 @@ function inicializarPaginaContacto() {
   formulario.addEventListener("submit", manejarSubmitContacto);
 }
 
-// ============ INICIO DE TODO EL SITIO ============
+
 
 document.addEventListener("DOMContentLoaded", function () {
   mostrarDestinos("contenedorDestacados", 3);
